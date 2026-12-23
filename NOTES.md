@@ -15,6 +15,8 @@ keeps its empty sections. -->
 
 ## Interface
 
+- The game has its own icon, in its window and on the taskbar.
+
 ## Fixes
 
 # v0.2 · 2026-12-03
